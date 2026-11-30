@@ -42,19 +42,13 @@
     "ZSE": {
       "currency": "ZWG",
       "startingCash": 20000,
-      "cash": 0,
+      "cash": 2167.93935969802,
       "holdings": [
         {
           "ticker": "BAT.ZW",
           "name": "British American Tobacco Zimbabwe Limited",
           "shares": 17.52577320491019,
           "avgCost": 228.235294
-        },
-        {
-          "ticker": "FML.ZW",
-          "name": "First Mutual Holdings Limited",
-          "shares": 951.7129405360238,
-          "avgCost": 4.202948
         },
         {
           "ticker": "MASH.ZW",
@@ -71,8 +65,8 @@
         {
           "ticker": "CBZ.ZW",
           "name": "Cbz Holdings Limited",
-          "shares": 94.0613436042723,
-          "avgCost": 29.999382
+          "shares": 105.8931537703285,
+          "avgCost": 32.71872072637361
         },
         {
           "ticker": "PROL.ZW",
@@ -82,7 +76,7 @@
         }
       ],
       "startDate": "2026-11-03",
-      "lastRebalanceDate": "2026-11-16"
+      "lastRebalanceDate": "2026-11-30"
     }
   },
   "transactions": [
@@ -215,6 +209,26 @@
       "reason": "PROL.zw (Proplastics) Q3 2026 Trading Update (announcements.json, 2026-11-15; PDF text extracted via pdftotext after WebFetch could not parse the binary stream): sales volumes +16% YoY to 6,295 tons, revenue +17% YoY to $19.5m, production volumes +20% YoY to 6,877 tons, raw material supply stable, outlook explicitly positive on continued capacity investment and monetary/power stability -- a broad-based, unambiguously positive update with no offsetting negative metric. Price has sat flat at 1.154542 with zero volume for 6 straight sessions (11-09 through 11-16), so the market has not yet traded on this result at all -- a genuine pre-move entry rather than a chase, same pattern as the CBZ.ZW buy on 2026-11-12. Deployed the ZSE fund's full idle cash balance (ZWG38.34, otherwise sitting unused since 11-06) into this position; resulting size is ~0.2% of fund value, trivial relative to the 30% cap.",
       "date": "2026-11-16",
       "market": "ZSE"
+    },
+    {
+      "date": "2026-11-30",
+      "market": "ZSE",
+      "action": "sell",
+      "ticker": "FML.ZW",
+      "shares": 951.7129405360238,
+      "price": 2.990116,
+      "fee": 28.457320909,
+      "reason": "FML.ZW (First Mutual Holdings) broke to a fresh multi-week low, -8.0% to ZWG2.990116, on 4,300 shares -- the highest volume print for this normally thin ticker (typical 100-1,800 shares) since the 11-13 liquidity event (268,100 shares), and the sharpest single-day decline of its slide. This extends an unbroken, near-continuous decline from the ZWG4.10 peak on 2026-11-16 across 9 of the last 10 sessions (11-17 through 11-30, only 11-23 flat) with zero FML.ZW-specific announcement anywhere in the feed, and today's close is below the prior 2026-11-05 low of ZWG3.002584 -- a confirmed fresh low, not merely a dip within an established range. This matches this fund's established no-news-sell bar (the HIPO.ZW precedent: sustained multi-session decline on confirmed volume to fresh lows, with no stabilization) more cleanly than HIPO.ZW's own case, which only ran 4 sessions. Exiting the full position to limit further downside."
+    },
+    {
+      "date": "2026-11-30",
+      "market": "ZSE",
+      "action": "buy",
+      "ticker": "CBZ.ZW",
+      "shares": 11.831810166056195,
+      "price": 54.337108,
+      "fee": 6.4290634683,
+      "reason": "CBZ.ZW extended its rally yet again, +10.37% to ZWG54.337108 on real, sustained volume (357,200 shares, a 5th straight real-volume up session), cumulative +81.1% off the ZWG30.00 base since 2026-11-18 -- continued, high-conviction repricing of the Q3 2026 Trading Update (announcements.json, 2026-11-12: customer deposits +53.8% YTD, net loans +54.5%, total assets +38.0%, profit after tax +0.9%, total income +8.7%) already identified and bought on 11-12. On every session from 11-19 through 11-27 this fund noted it 'would ordinarily support adding to the position, but the fund has zero cash' -- today's FML.ZW sell finally frees cash to act on that long-standing, already-documented thesis. Sized the add to bring CBZ.ZW to exactly the 30% maxPositionPct cap (29.9966% of fund value post-trade, versus 26.64% pre-trade), the maximum the fund's own concentration rule allows rather than an arbitrary amount. Remaining cash (~ZWG2,167.94) left idle pending a fresh, independently-justified signal rather than forced into a position without one."
     }
   ],
   "notes": [
@@ -285,6 +299,10 @@
     {
       "date": "2026-11-06",
       "text": "Reviewed today's closing prices and the full announcements.json feed. No company-specific announcements dated 2026-11-06 touch any held ticker on either exchange (the only new item today, a UNIF.zw circular, is for a ticker neither fund holds).\n\nVFEX: All five holdings moved on today's data, but the moves are thin-volume noise rather than a real trend. INN.VX +5.93% to $1.6159, AXIA.VX +3.38% to $0.1619 and SIM.VX +7.39% to $0.7007 all 'bounced' after yesterday's broad-based selloff, but on trivial volume (6,566 / 354 / 691 shares respectively, vs. hundreds of thousands on the days that actually moved the market) -- a handful of trades setting the whole day's print, not a reversal to act on. PHL.VX -0.3% and CMCL.VX -2.32% were similarly inconsequential on tiny volume (741 and 8 shares). No trades; held all five positions unchanged. VFEX total value: $477.59 (no cash, fully invested).\n\nZSE: Sold the full HIPO.ZW position (320.05023509 shares at $9.115789, fee $29.18, net proceeds $2,888.34). This is a case where the price action itself is the citable signal: HIPO.ZW has now fallen for 3 of the last 4 sessions on real, substantial volume (137,600 shares on 10-30, 13,000 on 11-03, 142,500 shares today), not thin-liquidity noise -- a cumulative -27.1% decline from the $12.498038 level the fund bought at on 2026-11-03 (12.498038 -> 11.503077 -> 10.00 -> 10.00 -> 9.115789 today, -8.84% today alone), with zero announcements for the ticker anywhere in the feed to explain or counter it. Unlike FML.ZW, which slid for three sessions and has since flattened out at 3.002584 for two straight days (held unchanged, no news either), HIPO.ZW is still making fresh lows with no sign of stabilizing, so this reads as a confirmed downtrend rather than a one-off dip worth riding out. Held BAT.ZW (flat), FML.ZW (flat, stabilized), MASH.ZW (-0.59%, held) and SEED.ZW (-3.15%, held) unchanged -- none of these had news or a comparably sustained, high-volume move. ZSE total value: ZWG17,297.10 (cash ZWG2,888.34, holdings ZWG14,408.76); will look to redeploy the freed cash if a specific announcement or clearer setup emerges."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Reviewed announcements.json and today's closing prices/volumes before deciding on trades. One trade pair executed in the ZSE fund (sold FML.ZW, added to CBZ.ZW); no trades in VFEX.\n\nAnnouncements: zero new dated items -- the most recent dated item in the whole feed is still DZL.zw's Circular to Shareholders (2026-11-25), already reviewed and not actionable (DZL.ZW not held by either fund, EGM still three weeks out, proposal subject to shareholder/regulatory approval). No new company-specific news for any ticker held in either fund, or for any other ticker.\n\nVFEX: fund holds zero cash (fully invested across INN.VX, AXIA.VX, PHL.VX, CMCL.VX, SIM.VX), so no buys were possible regardless of signal strength. INN.VX +2.96% to $1.4483 on real volume (364,423 shares) is simply the latest flip in its long-running two-way chop, no INN.VX-specific news; held. CMCL.VX +1.38% to $33.5715 on volume (28,616 shares), a 4th straight up session off the 11-25 low (-19.38% -> +7.61% -> +17.39% -> +1.38%, now +28.1% off that low) but still part of its established pattern of large, largely unexplained thin-to-moderate-liquidity swings with zero CMCL-specific or gold-price news; a gain, not a sell candidate, and no cash to add regardless; held. SIM.VX +2.22% to $0.6315 on heavy volume (767,073 shares, its largest print in this fund's holding history), bouncing back above the 0.6507-0.7876 whipsaw range floor it had broken marginally below on 11-27 -- yesterday's single-day break was flagged as needing a confirming second down session, and instead it reversed, so there is no confirmed downtrend to act on; held. AXIA.VX +0.29% to $0.1725 and PHL.VX +0.2% to $1.3501, both inconsequential; held, no news. No VFEX trades; all five positions held, 18.95%-22.15% of fund value (recomputed from today's exact closing prices), within the 30% cap. VFEX total value: $443.86 (no cash, up from $437.81 on 11-27).\n\nZSE: FML.ZW (First Mutual Holdings) broke to a fresh multi-week low, -8.0% to ZWG2.990116, on 4,300 shares -- the heaviest print for this normally thin ticker (typical recent prints 100-1,800 shares) since the 11-13 liquidity event (268,100 shares), and the sharpest single-day decline of its slide. This extends a near-continuous decline from the ZWG4.10 peak on 2026-11-16 across 9 of the last 10 sessions (11-17 through 11-30, only 11-23 flat), with zero FML.ZW-specific announcement anywhere in the feed, and today's close is below the prior 2026-11-05 low of ZWG3.002584 -- a confirmed fresh low, not a dip within an established range. This fund's established no-news-sell bar (the HIPO.ZW precedent on 11-06: a sustained multi-session decline on confirmed volume to fresh lows, with no stabilization) is met here even more cleanly than in the HIPO.ZW case, which only ran 4 sessions -- sold the full position (951.7129405360238 shares at ZWG2.990116, fee ZWG28.46, gross proceeds ZWG2,845.73). Separately, and on its own merits: CBZ.ZW extended its rally again, +10.37% to ZWG54.337108 on real, sustained volume (357,200 shares), a 5th straight real-volume up session, cumulative +81.1% off the ZWG30.00 base since 11-18 -- continued, high-conviction repricing of the Q3 2026 Trading Update (announcements.json, 2026-11-12: customer deposits +53.8% YTD, net loans +54.5%, total assets +38.0%, profit after tax +0.9%, total income +8.7%) already identified and bought on 11-12. Every daily note from 11-19 through 11-27 recorded that this move 'would ordinarily support adding to the position, but the fund has zero cash' -- today's FML.ZW sale finally freed cash to act on that long-documented thesis, so bought 11.831810166056195 CBZ.ZW shares at ZWG54.337108 (fee ZWG6.43, cost ZWG642.91), sized precisely to bring the position to 29.9966% of fund value -- the maximum the 30% maxPositionPct cap allows, not an arbitrary round number. Remaining proceeds (ZWG2,167.94) were left as cash rather than forced into another position without its own citable signal. Other ZSE holdings: BAT.ZW +6.49% to ZWG200.0005 on light volume (500 shares), a partial bounce off 11-26's -14.63% drop, inconsequential and no news; held. MASH.ZW -0.56% to ZWG1.69 on thin volume (100 shares); held. SEED.ZW -0.74% to ZWG4.16875 on light-ish volume (3,200 shares), a mild continuation of its recent drift, below this fund's sell bar; held. PROL.ZW flat at ZWG1.549985 on zero volume; held, still a trivial 0.27% of fund value. Post-trade ZSE positions: 0.27%-29.9966% of fund value, within the 30% cap. ZSE total value: ZWG19,181.91 (cash ZWG2,167.94, holdings ZWG17,013.97), up from ZWG19,216.80 pre-trade mark (the two trade fees cost ZWG34.89 combined; the underlying mark-to-market gain from CBZ.ZW's and BAT.ZW's moves, partly offset by FML.ZW's and SEED.ZW's declines, more than covered it versus 11-27's ZWG18,820.90).\n\nNon-held tickers: no VFEX or ZSE ticker outside current holdings combined a supporting announcement with an un-repriced move today; the VFEX fund holds zero cash regardless, and the ZSE fund's remaining cash (ZWG2,167.94) was left idle pending its own independently-justified signal rather than forced into a new position."
     }
   ]
 }
