@@ -5004,5 +5004,77 @@
     "marketCap": 79598657.6,
     "change": -1.87,
     "volume": 13112
+  },
+  {
+    "ticker": "CASS.ETF",
+    "date": "2026-12-01",
+    "closingPrice": 0.11,
+    "marketCap": 5130000,
+    "change": 0,
+    "volume": 500
+  },
+  {
+    "ticker": "DATVE.ETF",
+    "date": "2026-12-01",
+    "closingPrice": 0.080778,
+    "marketCap": 10890000,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "MORGA.ETF",
+    "date": "2026-12-01",
+    "closingPrice": 0.11,
+    "marketCap": 0,
+    "change": 0,
+    "volume": 70
+  },
+  {
+    "ticker": "MORGA3.ETF",
+    "date": "2026-12-01",
+    "closingPrice": 1.45,
+    "marketCap": 0,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "REVIT.REIT",
+    "date": "2026-12-01",
+    "closingPrice": 2,
+    "marketCap": 736652488,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "TIGER.REIT",
+    "date": "2026-12-01",
+    "closingPrice": 1.095024,
+    "marketCap": 2047082683.837296,
+    "change": 1.68,
+    "volume": 10380
+  },
+  {
+    "ticker": "EAGLE.REIT",
+    "date": "2026-12-01",
+    "closingPrice": 0.2902,
+    "marketCap": 52705688.7,
+    "change": -2.78,
+    "volume": 2131
+  },
+  {
+    "ticker": "FIRST.ETF",
+    "date": "2026-12-01",
+    "closingPrice": 0.1098,
+    "marketCap": 9210817.1952,
+    "change": -0.18,
+    "volume": 1954
+  },
+  {
+    "ticker": "PFUMA.REIT",
+    "date": "2026-12-01",
+    "closingPrice": 0.1517,
+    "marketCap": 82032040.475,
+    "change": 3.06,
+    "volume": 1757
   }
 ]
