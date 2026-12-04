@@ -320,5 +320,19 @@
     "value": 18990.22,
     "cash": 2208.06,
     "holdingsValue": 16782.16
+  },
+  {
+    "date": "2026-12-04",
+    "market": "VFEX",
+    "value": 411.19,
+    "cash": 0,
+    "holdingsValue": 411.19
+  },
+  {
+    "date": "2026-12-04",
+    "market": "ZSE",
+    "value": 18903,
+    "cash": 2208.06,
+    "holdingsValue": 16694.95
   }
 ]
