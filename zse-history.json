@@ -54689,5 +54689,261 @@
     "marketCap": 1163660023.04,
     "change": 0,
     "volume": 0
+  },
+  {
+    "ticker": "AFDS.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 21.5,
+    "marketCap": 2709740438.5,
+    "change": 4.62,
+    "volume": 35500
+  },
+  {
+    "ticker": "ARTD.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.1935,
+    "marketCap": 84555118.9665,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "ARIS.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.141139,
+    "marketCap": 229688986.88270497,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "BAT.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 145.7273,
+    "marketCap": 3006866721.9140997,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "CAFCA.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 33.95,
+    "marketCap": 296556916.6,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "CBZ.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 51.672,
+    "marketCap": 32179571986.079998,
+    "change": -0.82,
+    "volume": 1000
+  },
+  {
+    "ticker": "CFI.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 7.9305,
+    "marketCap": 840957159.1875,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "DZL.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 5.6,
+    "marketCap": 2004804804.8,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "DLTA.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 33.2256,
+    "marketCap": 44882998621.68,
+    "change": 1.82,
+    "volume": 165200
+  },
+  {
+    "ticker": "FBC.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 13.5,
+    "marketCap": 9071324014.5,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "FIDL.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 1.15,
+    "marketCap": 125261784.64999999,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "FML.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 4.41,
+    "marketCap": 3043530894.6,
+    "change": 14.74,
+    "volume": 2000
+  },
+  {
+    "ticker": "GBH.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.0752,
+    "marketCap": 40351464.449599996,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "HIPO.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 9.502912,
+    "marketCap": 1834257433.882368,
+    "change": 0.02,
+    "volume": 45600
+  },
+  {
+    "ticker": "MASH.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 1.649175,
+    "marketCap": 2783121358.042575,
+    "change": -0.05,
+    "volume": 19400
+  },
+  {
+    "ticker": "MSHL.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 5,
+    "marketCap": 1196940535,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "MEIK.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 2.038318,
+    "marketCap": 522116666.09363794,
+    "change": -9.74,
+    "volume": 21400
+  },
+  {
+    "ticker": "NPKZ.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 1.5,
+    "marketCap": 1133472151.5,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "NMB.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 8.5,
+    "marketCap": 3817601753,
+    "change": -5.56,
+    "volume": 100
+  },
+  {
+    "ticker": "PROL.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 2.25,
+    "marketCap": 584699107.5,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "RTG.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 1.2525,
+    "marketCap": 3125608167.6075,
+    "change": 0.1,
+    "volume": 2700
+  },
+  {
+    "ticker": "RIOZ.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.84,
+    "marketCap": 102504754.8,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "SEED.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 4.354615,
+    "marketCap": 1127871086.093875,
+    "change": 2.08,
+    "volume": 1300
+  },
+  {
+    "ticker": "SACL.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.057529,
+    "marketCap": 271254070.657624,
+    "change": -0.29,
+    "volume": 119100
+  },
+  {
+    "ticker": "TNCI.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.849056,
+    "marketCap": 3561618350.405024,
+    "change": -0.03,
+    "volume": 155200
+  },
+  {
+    "ticker": "TURN.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.1505,
+    "marketCap": 649516838.0995,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "WILD.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.0529,
+    "marketCap": 94056275.54120001,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "ZBFH.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 8.3,
+    "marketCap": 1454082328.6000001,
+    "change": 7.7,
+    "volume": 100
+  },
+  {
+    "ticker": "ZECO.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.000018,
+    "marketCap": 8340.077898,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "ZIMP.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.0704,
+    "marketCap": 40550400,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "ZSEH.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 4.2485,
+    "marketCap": 436374141.21999997,
+    "change": -1.2,
+    "volume": 500
+  },
+  {
+    "ticker": "ZIMR.ZW",
+    "date": "2026-12-11",
+    "closingPrice": 0.64,
+    "marketCap": 1163660023.04,
+    "change": 0,
+    "volume": 0
   }
 ]
