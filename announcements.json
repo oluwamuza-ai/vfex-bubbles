@@ -55,15 +55,15 @@
   },
   {
     "ticker": "MEIK.ZW",
-    "title": "MEIK.zw EGM Results",
-    "date": "2026-11-03",
-    "url": "https://zseh-direct-uploads.s3.us-east-1.amazonaws.com/websites/6ae97bb488d3d_1793686452_MEIK.zw_EGM_Results.pdf"
-  },
-  {
-    "ticker": "MEIK.ZW",
     "title": "MEIK.zw AGM Results",
     "date": "2026-11-03",
     "url": "https://zseh-direct-uploads.s3.us-east-1.amazonaws.com/websites/6ae97b99255cb_1793686425_MEIK.zw_AGM_Results.pdf"
+  },
+  {
+    "ticker": "MEIK.ZW",
+    "title": "MEIK.zw EGM Results",
+    "date": "2026-11-03",
+    "url": "https://zseh-direct-uploads.s3.us-east-1.amazonaws.com/websites/6ae97bb488d3d_1793686452_MEIK.zw_EGM_Results.pdf"
   },
   {
     "ticker": "INV.VX",
