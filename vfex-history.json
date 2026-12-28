@@ -24992,5 +24992,157 @@
     "marketCap": 34458048.6,
     "change": 0,
     "volume": 0
+  },
+  {
+    "ticker": "AAU.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.0287,
+    "marketCap": 82138011.0922,
+    "change": -2.05,
+    "volume": 6919
+  },
+  {
+    "ticker": "AXIA.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.1736,
+    "marketCap": 98309571.3264,
+    "change": 0.06,
+    "volume": 35750
+  },
+  {
+    "ticker": "CMCL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 24.5497,
+    "marketCap": 474670388.92630005,
+    "change": 1.48,
+    "volume": 2632
+  },
+  {
+    "ticker": "INFR.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.2301,
+    "marketCap": 688496753.0103,
+    "change": -4.13,
+    "volume": 3054
+  },
+  {
+    "ticker": "FCA.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.158,
+    "marketCap": 341641176.782,
+    "change": 0,
+    "volume": 14236
+  },
+  {
+    "ticker": "INN.VX",
+    "date": "2026-12-28",
+    "closingPrice": 1.4201,
+    "marketCap": 817873151.645,
+    "change": 0.04,
+    "volume": 36112
+  },
+  {
+    "ticker": "INV.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.0763,
+    "marketCap": 13914469.872100001,
+    "change": 1.46,
+    "volume": 9351
+  },
+  {
+    "ticker": "KARO.VX",
+    "date": "2026-12-28",
+    "closingPrice": 100,
+    "marketCap": 0,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "KAV.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.022,
+    "marketCap": 100287695.618,
+    "change": 0,
+    "volume": 7990
+  },
+  {
+    "ticker": "NED.VX",
+    "date": "2026-12-28",
+    "closingPrice": 13.5,
+    "marketCap": 2177185.5,
+    "change": -2.88,
+    "volume": 177
+  },
+  {
+    "ticker": "OLD.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.8666,
+    "marketCap": 3897999107.7146,
+    "change": -0.39,
+    "volume": 9859
+  },
+  {
+    "ticker": "PHL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 1.3708,
+    "marketCap": 1103617990.2308,
+    "change": 0.06,
+    "volume": 6263
+  },
+  {
+    "ticker": "SCIL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.4,
+    "marketCap": 157771883.6,
+    "change": 3.95,
+    "volume": 50
+  },
+  {
+    "ticker": "SIM.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.6531,
+    "marketCap": 367162885.0428,
+    "change": 18.21,
+    "volume": 106633
+  },
+  {
+    "ticker": "TANG.ZW",
+    "date": "2026-12-28",
+    "closingPrice": 0.13,
+    "marketCap": 68261829.09,
+    "change": 1.09,
+    "volume": 100
+  },
+  {
+    "ticker": "TSL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.21,
+    "marketCap": 76550467.35,
+    "change": 2.14,
+    "volume": 2500
+  },
+  {
+    "ticker": "UNIF.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.1317,
+    "marketCap": 14022657.0129,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "WPHL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.1835,
+    "marketCap": 183500000,
+    "change": 0,
+    "volume": 0
+  },
+  {
+    "ticker": "ZIMPL.VX",
+    "date": "2026-12-28",
+    "closingPrice": 0.1,
+    "marketCap": 34458048.6,
+    "change": 0,
+    "volume": 0
   }
 ]
